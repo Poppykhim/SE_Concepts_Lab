@@ -831,6 +831,8 @@ _This project serves as both a functional student management application and an 
 
 - Virak Rith
 
+  - Link to GitHub Account : [Click Here](https://github.com/Poppykhim/SE_Concepts_Lab.git) <3
+
 ---
 
 ### Summary
